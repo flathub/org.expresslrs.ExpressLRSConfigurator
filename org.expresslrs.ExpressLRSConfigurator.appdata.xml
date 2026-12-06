@@ -6,6 +6,7 @@
   <metadata_license>CC0-1.0</metadata_license>
   <developer_name>ExpressLRS</developer_name>
   <summary>Cross platform configuration tool for the ExpressLRS firmware</summary>
+  <summary xml:lang="de">Plattformübergreifendes Konfigurationswerkzeug für die ExpressLRS-Firmware</summary>
   <url type="homepage">https://www.expresslrs.org/</url>
   <url type="donation">https://opencollective.com/expresslrs</url>
   <url type="bugtracker">https://github.com/ExpressLRS/ExpressLRS-Configurator/issues</url>
@@ -17,22 +18,25 @@
       ExpressLRS-Configurator is a cross platform configuration tool for the ExpressLRS firmware.
       Allowing you to configure your ExpressLRS radio module and bind it to your transmitter. Or just keep them up to date.
     </p>
+  <p xml:lang="de">ExpressLRS Configurator ist ein plattformübergreifendes Werkzeug für die ExpressLRS-Firmware. Damit können Sie Ihr ExpressLRS-Funkmodul konfigurieren, an Ihren Sender binden und die Firmware auf dem neuesten Stand halten.</p>
   </description>
   <keywords>
     <keyword>radio</keyword>
     <keyword>radio control</keyword>
     <keyword>fpv</keyword>
     <keyword>drone</keyword>
-  </keywords>
+  <keyword xml:lang="de">Funk</keyword><keyword xml:lang="de">Fernsteuerung</keyword><keyword xml:lang="de">FPV</keyword><keyword xml:lang="de">Drohne</keyword></keywords>
   <launchable type="desktop-id">org.expresslrs.ExpressLRSConfigurator.desktop</launchable>
   <screenshots>
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/razzeee/org.expresslrs.ExpressLRSConfigurator/1.5.3/screenshots/expresslrs-configurator-1.png</image>
       <caption>General configuration tab</caption>
+    <caption xml:lang="de">Reiter für allgemeine Einstellungen</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/razzeee/org.expresslrs.ExpressLRSConfigurator/1.5.3/screenshots/expresslrs-configurator-2.png</image>
       <caption>Backpack configuration tab</caption>
+    <caption xml:lang="de">Reiter für Backpack-Einstellungen</caption>
     </screenshot>
   </screenshots>
   <releases>
@@ -40,9 +44,13 @@
       <description>
         <ul>
           <li>The Lua button now opens a download dialog with two options:</li>
+          <li xml:lang="de">Die Lua-Schaltfläche öffnet jetzt einen Download-Dialog mit zwei Optionen:</li>
           <li>ExpressLRS Lua from the new ExpressLRS/Lua releases: configuration tool, bind manager and widgets. Needs EdgeTX 2.12.1 or newer and ExpressLRS 3.5.4 or newer</li>
+          <li xml:lang="de">ExpressLRS Lua aus den neuen ExpressLRS/Lua-Releases: Konfigurationswerkzeug, Bindungsverwaltung und Widgets. Erfordert EdgeTX ab Version 2.12.1 und ExpressLRS ab Version 3.5.4</li>
           <li>Legacy script: configuration tool only, for EdgeTX 2.11 or older and OpenTX</li>
+          <li xml:lang="de">Älteres Skript: nur das Konfigurationswerkzeug, für EdgeTX 2.11 oder älter sowie für OpenTX</li>
           <li>Update translations (thank you to all Crowdin translators!)</li>
+        <li xml:lang="de">Übersetzungen aktualisiert (vielen Dank an alle, die auf Crowdin mitübersetzt haben!)</li>
         </ul>
       </description>
     </release>
