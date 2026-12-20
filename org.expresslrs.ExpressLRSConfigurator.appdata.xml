@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
   <id>org.expresslrs.ExpressLRSConfigurator</id>
-  <name>ExpressLRS Configurator</name>
+  <name translate="no">ExpressLRS Configurator</name>
   <project_license>GPL-3.0</project_license>
   <metadata_license>CC0-1.0</metadata_license>
-  <developer_name>ExpressLRS</developer_name>
+  <developer_name translate="no">ExpressLRS</developer_name>
   <summary>Cross platform configuration tool for the ExpressLRS firmware</summary>
   <summary xml:lang="de">Plattformübergreifendes Konfigurationswerkzeug für die ExpressLRS-Firmware</summary>
   <url type="homepage">https://www.expresslrs.org/</url>
